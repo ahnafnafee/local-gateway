@@ -1,0 +1,15 @@
+/*
+!/.gitignore
+!/README.md
+!/cyber-frost-35b/
+/cyber-frost-35b/*
+!/cyber-frost-35b/Local-Gateway.ps1
+!/cyber-frost-35b/Start-Gateway.ps1
+!/cyber-frost-35b/Start-Inference.ps1
+!/cyber-frost-35b/Start-OXR.ps1
+!/cyber-frost-35b/Start-PaddleOCR.ps1
+!/cyber-frost-35b/litellm.yaml
+!/cyber-frost-35b/local-backends.json
+!/oxr-1.0/
+/oxr-1.0/*
+!/oxr-1.0/serve.py

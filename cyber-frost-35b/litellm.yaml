@@ -1,0 +1,66 @@
+model_list:
+  - model_name: cyber-frost-35b
+    litellm_params:
+      model: openai/cyber-frost-35b
+      api_base: http://127.0.0.1:8095/v1
+      api_key: os.environ/LITELLM_MASTER_KEY
+      timeout: 1800
+      max_retries: 0
+    model_info:
+      mode: chat
+      max_input_tokens: 122880
+      max_output_tokens: 8192
+      input_cost_per_token: 0
+      output_cost_per_token: 0
+      cache_creation_input_token_cost: 0
+      cache_read_input_token_cost: 0
+  - model_name: qwen4-35b-a3b-uncensored
+    litellm_params:
+      model: openai/qwen4-35b-a3b-uncensored
+      api_base: http://127.0.0.1:8196/v1
+      api_key: os.environ/LITELLM_MASTER_KEY
+      timeout: 1800
+      max_retries: 0
+    model_info:
+      mode: chat
+      max_input_tokens: 122880
+      max_output_tokens: 8192
+      input_cost_per_token: 0
+      output_cost_per_token: 0
+      cache_creation_input_token_cost: 0
+      cache_read_input_token_cost: 0
+
+  - model_name: paddleocr-vl-1.8
+    litellm_params:
+      model: openai/paddleocr-vl-1.8
+      api_base: http://127.0.0.1:8197/v1
+      api_key: os.environ/LITELLM_MASTER_KEY
+      timeout: 1800
+      max_retries: 0
+    model_info:
+      mode: chat
+      supports_vision: true
+      max_tokens: 16384
+      input_cost_per_token: 0
+      output_cost_per_token: 0
+
+  - model_name: oxr-1.0
+    litellm_params:
+      model: openai/oxr-1.0
+      api_base: http://127.0.0.1:8198/v1
+      api_key: os.environ/LITELLM_MASTER_KEY
+      timeout: 1800
+      max_retries: 0
+    model_info:
+      mode: chat
+      supports_vision: true
+      max_tokens: 8192
+      max_output_tokens: 4096
+      input_cost_per_token: 0
+      output_cost_per_token: 0
+
+litellm_settings:
+  drop_params: true
+  num_retries: 0
+  request_timeout: 1800
+  telemetry: false

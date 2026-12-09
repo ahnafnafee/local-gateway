@@ -1,0 +1,48 @@
+[
+  {
+    "ModelId": "cyber-frost-35b",
+    "ModelBytes": 30956440352,
+    "ExclusiveGroup": "rtx-3080",
+    "Port": 8095,
+    "Script": "Start-Inference.ps1",
+    "Executable": "llama/llama-server.exe",
+    "ProcessNames": ["llama-server.exe"],
+    "CommandPath": "model/IQ4_XS/Cyber-Frost-35B-IQ4_XS.gguf"
+  },
+  {
+    "ModelId": "qwen4-35b-a3b-uncensored",
+    "ModelBytes": 30969957088,
+    "ExclusiveGroup": "rtx-3080",
+    "AdaptiveVram": true,
+    "DefaultMicroBatch": 1024,
+    "DefaultExpertCpuShare": 0.95,
+    "Port": 8196,
+    "Script": "Start-Inference.ps1",
+    "Executable": "llama/llama-server.exe",
+    "ProcessNames": ["llama-server.exe"],
+    "CommandPath": "../qwen4-35b-a3b-uncensored/model/Qwen4-35B-A3B-Uncensored-IQ4_XS.gguf"
+  },
+  {
+    "ModelId": "paddleocr-vl-1.8",
+    "ModelBytes": 935768736,
+    "ProjectorBytes": 881770560,
+    "ExclusiveGroup": "rtx-3080",
+    "Port": 8197,
+    "Script": "Start-PaddleOCR.ps1",
+    "Executable": "llama/llama-server.exe",
+    "ProcessNames": ["llama-server.exe"],
+    "CommandPath": "../paddleocr-vl-1.8/model/PaddleOCR-VL-1.8-GGUF.gguf",
+    "ProjectorPath": "../paddleocr-vl-1.8/model/PaddleOCR-VL-1.8-GGUF-mmproj.gguf"
+  },
+  {
+    "ModelId": "oxr-1.0",
+    "ModelBytes": 3068857520,
+    "ExclusiveGroup": "rtx-3080",
+    "Port": 8198,
+    "Script": "Start-OXR.ps1",
+    "Executable": "../oxr-1.0/venv/Scripts/python.exe",
+    "RuntimeExecutable": "C:/Python312/python.exe",
+    "ProcessNames": ["python.exe"],
+    "CommandPath": "../oxr-1.0/serve.py"
+  }
+]
